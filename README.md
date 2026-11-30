@@ -3,7 +3,8 @@
 **А мне инфраструктура дороже написания кода......**
 
 Работаю с **Linux, Docker Compose, CI/CD и Bash**
-Пишу backend на Java и Go
+
+Пишу backend на **Java** и **Go**
 
 ### О себе
 
